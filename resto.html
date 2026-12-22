@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAVOURÉ | Modern Dining</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="resto.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header id="top">
+      <nav class="navbar">
+        <a href="#home" class="logo">
+          SAVOURÉ
+          <span>MODERN DINING</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#dishes">The Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#dishes" class="nav-button">Explore Menu ↗</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HOME SECTION -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">GOOD FOOD. GOOD MOMENTS.</p>
+
+          <h1>
+            A little more<br />
+            <em>love</em> on every plate.
+          </h1>
+
+          <p class="hero-description">
+            Thoughtfully prepared dishes, beautiful ingredients, and moments
+            worth sharing. Welcome to your new favourite table.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#dishes" class="btn-primary"> Discover Our Dishes ↗ </a>
+
+            <a href="#about" class="text-link"> Our Story ↓ </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <span>01 / A PLACE TO SLOW DOWN</span>
+          <a href="#about">SCROLL TO EXPLORE ↓</a>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="about section-padding" id="about">
+        <div class="about-container">
+          <div class="about-images">
+            <img
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+              alt="Beautifully prepared food"
+              class="about-main-image"
+            />
+
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=85"
+              alt="Restaurant dining"
+              class="about-small-image"
+            />
+
+            <div class="image-stamp">
+              MADE WITH
+              <strong>HEART</strong>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="section-label">A NOTE FROM OUR TABLE</p>
+
+            <h2>
+              More than a meal.<br />
+              <em>A feeling.</em>
+            </h2>
+
+            <p>
+              At SAVOURÉ, we believe the best memories are made around the
+              table. Every plate is inspired by the joy of good food, the beauty
+              of simple ingredients, and the pleasure of sharing something
+              special.
+            </p>
+
+            <p>
+              Come as you are, take your time, and let us make you feel at home.
+            </p>
+
+            <div class="owner">
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=180&q=85"
+                alt="Restaurant owner"
+              />
+
+              <div>
+                <h4>Our Founder</h4>
+                <span>Founder & Host, SAVOURÉ</span>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn-dark"> Get In Touch ↗ </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DISHES SECTION -->
+      <section class="dishes section-padding" id="dishes">
+        <div class="container">
+          <div class="dishes-heading">
+            <div>
+              <p class="section-label">FROM OUR KITCHEN</p>
+
+              <h2>Made to be <em>savoured.</em></h2>
+            </div>
+
+            <p>
+              A few favourites from our table.<br />
+              Freshly made, beautifully served.
+            </p>
+          </div>
+
+          <div class="dish-grid">
+            <!-- DISH 1 -->
+            <div class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"
+                alt="Garden pesto pasta"
+              />
+
+              <div class="dish-info">
+                <div>
+                  <h3>Garden Pesto Pasta</h3>
+                  <p>Fresh basil · Parmesan · Pine nuts</p>
+                </div>
+
+                <span>₱320</span>
+              </div>
+            </div>
+
+            <!-- DISH 2 -->
+            <div class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
+                alt="Grilled steak"
+              />
+
+              <div class="dish-info">
+                <div>
+                  <h3>Signature Grilled Steak</h3>
+                  <p>Herb butter · Roasted vegetables</p>
+                </div>
+
+                <span>₱580</span>
+              </div>
+            </div>
+
+            <!-- DISH 3 -->
+            <div class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1470324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=900&q=85"
+                alt="Creme brulee dessert"
+              />
+
+              <div class="dish-info">
+                <div>
+                  <h3>Golden Crème Brûlée</h3>
+                  <p>Vanilla custard · Caramelized sugar</p>
+                </div>
+
+                <span>₱220</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="menu-note">
+            Sample menu and prices. Replace with your actual offerings.
+          </p>
+        </div>
+      </section>
+
+      <!-- QUOTE SECTION -->
+      <section class="quote-section">
+        <div class="quote-content">
+          <span>“</span>
+
+          <h2>
+            Good food tastes better<br />
+            when <em>shared.</em>
+          </h2>
+
+          <p>YOUR TABLE IS WAITING.</p>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="contact section-padding" id="contact">
+        <div class="contact-container">
+          <div class="contact-info">
+            <p class="section-label">LET'S CONNECT</p>
+
+            <h2>
+              We'd love to<br />
+              hear <em>from you.</em>
+            </h2>
+
+            <p>
+              Have a question, a special request, or simply want to say hello?
+              Send us a message and we'll be happy to hear from you.
+            </p>
+
+            <div class="contact-item">
+              <span>☎</span>
+
+              <div>
+                <small>CALL US</small>
+                <a href="tel:09920126780">09920126780</a>
+                <a href="tel:09675543722">09675543722</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span>✉</span>
+
+              <div>
+                <small>EMAIL US</small>
+                <a href="mailto:alsilverio2307@gmail.com">
+                  alsilverio2307@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT FORM -->
+          <form
+            class="contact-form"
+            action="https://formsubmit.co/alsilverio2307@gmail.com"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New SAVOURÉ Website Message"
+            />
+
+            <input type="hidden" name="_template" value="table" />
+
+            <input type="text" name="_honey" style="display: none" />
+
+            <h3>Send a Message</h3>
+
+            <p>We'd love to hear from you.</p>
+
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+
+            <label for="message">Your Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn-primary submit-btn">
+              Send Message ↗
+            </button>
+
+            <small class="form-note">
+              Your message will be sent to our email.
+            </small>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <a href="#home" class="logo">
+          SAVOURÉ
+          <span>MODERN DINING</span>
+        </a>
+
+        <p>Made with care. Served with love.</p>
+
+        <a href="#top">BACK TO TOP ↑</a>
+      </div>
+
+      <div class="copyright">© 2026 SAVOURÉ. All rights reserved.</div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("show");
+      });
+
+      const links = navLinks.querySelectorAll("a");
+
+      links.forEach(function (link) {
+        link.addEventListener("click", function () {
+          navLinks.classList.remove("show");
+        });
+      });
+    </script>
+  </body>
+</html>
